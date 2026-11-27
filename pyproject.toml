@@ -1,0 +1,25 @@
+[project]
+name = "adaptive-thermal-testing"
+version = "0.1.0"
+description = "Adaptive & Thermal-Aware Semiconductor Testing MVP for High-Power AI Chips"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0.0,<2.3.0",
+    "pandas>=2.0.0",
+    "polars>=0.20.0",
+    "pyarrow>=14.0.0",
+    "scikit-learn>=1.5.0,<1.7.0",
+    "lightgbm==4.6.0",
+    "scipy>=1.11.0",
+    "streamlit>=1.32.0",
+    "plotly>=5.18.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
